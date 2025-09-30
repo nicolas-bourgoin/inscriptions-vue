@@ -1,0 +1,30 @@
+[
+  {
+    "nom": "Dupont",
+    "prenom": "Jean",
+    "categorie": "Senior",
+    "classement": 1,
+    "temps": "00:42:30"
+  },
+  {
+    "nom": "Martin",
+    "prenom": "Sophie",
+    "categorie": "Junior",
+    "classement": 3,
+    "temps": "00:44:15"
+  },
+  {
+    "nom": "Durand",
+    "prenom": "Luc",
+    "categorie": "Senior",
+    "classement": 2,
+    "temps": "00:43:10"
+  },
+  {
+    "nom": "Petit",
+    "prenom": "Claire",
+    "categorie": "Junior",
+    "classement": 4,
+    "temps": "00:45:05"
+  }
+]
